@@ -1,0 +1,4 @@
+# TODO: add the actual implementation's dependencies with tested versions.
+# This placeholder intentionally installs no packages.
+# Confirm the Python version and PyTorch/CUDA installation separately.
+# Do not guess a framework or copy package versions from another project.

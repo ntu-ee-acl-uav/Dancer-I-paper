@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Environments and local credentials
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Experiment outputs
+runs/
+logs/
+outputs/
+wandb/
+mlruns/
+*.tfevents.*
+
+# Keep documentation; ignore local data, weights, and result artifacts
+/data/*
+!/data/README.md
+/checkpoints/*
+!/checkpoints/README.md
+/results/*
+!/results/README.md
+*.pt
+*.pth
+*.ckpt
+*.onnx

@@ -1,0 +1,15 @@
+{
+  "template_only": true,
+  "checkpoint_path": null,
+  "environment": {
+    "id": null,
+    "version": null
+  },
+  "evaluation": {
+    "seeds": null,
+    "episodes_per_seed": null,
+    "deterministic_policy": null
+  },
+  "metrics": [],
+  "normalization_statistics_path": null
+}

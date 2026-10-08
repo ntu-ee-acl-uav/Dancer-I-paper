@@ -1,0 +1,23 @@
+{
+  "template_only": true,
+  "algorithm": null,
+  "environment": {
+    "id": null,
+    "version": null
+  },
+  "training": {
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "total_env_steps": null,
+    "device": null
+  },
+  "hyperparameters": {
+    "learning_rate": null,
+    "batch_size": null,
+    "discount_factor": null
+  },
+  "checkpoint_selection_rule": null
+}
