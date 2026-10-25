@@ -1,15 +1,82 @@
 {
-  "template_only": true,
+  "documentation_only": true,
+  "source": "Supplied RA_L_DenseStaticEnv.pdf, Sections IV-D and V, Tables I-II",
   "checkpoint_path": null,
-  "environment": {
-    "id": null,
-    "version": null
-  },
+  "normalization_statistics_path": null,
+  "frozen_scene_manifest": null,
+  "evaluation_seeds": null,
   "evaluation": {
-    "seeds": null,
-    "episodes_per_seed": null,
-    "deterministic_policy": null
+    "deterministic_policy": true,
+    "exploration_noise": 0,
+    "reported_scene_count": 319,
+    "reported_dense_extreme_scene_count": 164,
+    "episodes_per_scene_per_method": 1,
+    "rotate_method_order": true,
+    "scene_seeds_disjoint_from_training": true
   },
-  "metrics": [],
-  "normalization_statistics_path": null
+  "scenes": {
+    "fixed_goal_xy_m": [
+      23,
+      0
+    ],
+    "random_goal_range_m": [
+      20,
+      24
+    ],
+    "random_goal_angle_deg": [
+      -60,
+      60
+    ],
+    "obstacle_counts": [
+      2,
+      5,
+      10,
+      12
+    ],
+    "obstacle_radius_m": 0.3,
+    "tier_spacing_floor_m": {
+      "S": 6,
+      "M": 4,
+      "D": 2,
+      "XD": 1
+    },
+    "reported_tier_counts": {
+      "S": 89,
+      "M": 66,
+      "D": 100,
+      "XD": 64
+    },
+    "exact_spacing_and_footprint_definition": null
+  },
+  "certificate": {
+    "goal_radius_m": 0.3,
+    "centroid_speed_threshold_m_s": 0.1,
+    "consecutive_measured_steps": 2,
+    "bearing_error_limit_at_certification": 0.25,
+    "require_no_failure": true,
+    "formation_size_is_certificate_condition": false
+  },
+  "metrics": {
+    "held_final_size_ratio": [
+      0.9,
+      1.15
+    ],
+    "cbf_correction_threshold_m_s": 0.1,
+    "cbf_cross_uav_aggregation": null,
+    "proportion_interval": "95% Wilson; requires integer numerator and denominator"
+  },
+  "methods": [
+    "Att-MASAC (adapted)",
+    "TSY-MADDPG",
+    "DANCER (T)",
+    "DANCER (T+S)",
+    "DANCER (T+S+Y)"
+  ],
+  "unresolved": [
+    "Per-cell scene manifest, seeds and exclusions",
+    "XD12 unequal method denominators",
+    "Failure detector and termination precedence",
+    "Checkpoint selection and independent training runs",
+    "Timing and failed-run aggregation rules"
+  ]
 }

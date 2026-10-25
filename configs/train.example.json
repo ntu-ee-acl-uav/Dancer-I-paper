@@ -1,23 +1,118 @@
 {
-  "template_only": true,
-  "algorithm": null,
-  "environment": {
-    "id": null,
-    "version": null
+  "documentation_only": true,
+  "source": "Supplied RA_L_DenseStaticEnv.pdf, Sections IV-V and Table I",
+  "algorithm": "MATD3 with CBF-filtered actions",
+  "simulation": {
+    "gazebo_sim_major": 8,
+    "px4_revision": null,
+    "ros_distribution": null,
+    "dds_versions": null,
+    "vehicle": "x500",
+    "num_uavs": 3,
+    "altitude_held": true,
+    "workspace_xy_m": [
+      60,
+      60
+    ],
+    "policy_period_s": 0.25,
+    "cbf_frequency_hz": 20,
+    "episode_limit_steps": 480
   },
   "training": {
-    "seeds": [
-      0,
-      1,
-      2
+    "total_environment_steps": 1500000,
+    "seeds": null,
+    "device": null,
+    "sparse_scene_fraction": 0.4,
+    "checkpoint_selection_rule": null,
+    "exploration_schedule": null
+  },
+  "networks": {
+    "observation_dim": 48,
+    "navigation_dim": 28,
+    "obstacle_records": 2,
+    "obstacle_record_dim": 10,
+    "actor_hidden": [
+      256,
+      256
     ],
-    "total_env_steps": null,
-    "device": null
+    "obstacle_encoder_hidden": [
+      64,
+      64
+    ],
+    "pooling": [
+      "masked_mean",
+      "masked_max"
+    ],
+    "scale_branch_layers": [
+      64,
+      64,
+      1
+    ],
+    "scale_branch_offline_training_details": null,
+    "critic_hidden": [
+      256,
+      256
+    ],
+    "num_critics": 2,
+    "joint_state_dim": 39,
+    "executed_action_dim": 7
   },
-  "hyperparameters": {
-    "learning_rate": null,
-    "batch_size": null,
-    "discount_factor": null
+  "optimizer": {
+    "actor_learning_rate": 0.0001,
+    "critic_learning_rate": 0.0002,
+    "discount": 0.99,
+    "target_update_tau": 0.01,
+    "batch_size": 128,
+    "replay_capacity": 500000,
+    "target_noise": 0.16,
+    "target_noise_clip": 0.4,
+    "policy_delay": 2
   },
-  "checkpoint_selection_rule": null
+  "control": {
+    "bearing_gain": 1,
+    "initial_formation_radius_m": 1.85,
+    "scale_rate_bound_per_s": 0.25,
+    "scale_gate_size_ratio": [
+      0.8,
+      1
+    ],
+    "velocity_bound_m_s": 1,
+    "yaw_rate_bound_rad_s": 0.15,
+    "inter_uav_distance_parameter_m": 1.5,
+    "obstacle_distance_parameter_m": 1.5,
+    "cbf_obstacle_gain": 3,
+    "cbf_inter_uav_gain": 2,
+    "slack_weight": 100000
+  },
+  "reward_documented_subset": {
+    "w_p": 5,
+    "w_in": 10,
+    "w_v": 6,
+    "w_aw": 4,
+    "w_h": 1,
+    "w_c": 0.15,
+    "clearance_bar_m": 1.5,
+    "w_dg": 0.5,
+    "danger_clearance_m": 1.35,
+    "w_b": 2,
+    "w_ext": 40,
+    "w_sm": 40,
+    "w_ret": 10,
+    "w_f": 100,
+    "c_max": 2,
+    "w_psi": 0.1,
+    "psi_free_deg": 8,
+    "w_omega": 0.02,
+    "w_delta_omega": 0.08,
+    "terminal_success": 120,
+    "terminal_collision": -150,
+    "terminal_workspace_exit": -200
+  },
+  "unresolved": [
+    "Full reward constants and normalization statistics",
+    "Actor-loss weights and caps",
+    "Offline scale-branch dataset and training procedure",
+    "Altitude and vertical-action handling",
+    "Simulator/software versions and training seeds"
+  ]
 }

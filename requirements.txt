@@ -1,4 +1,5 @@
-# TODO: add the actual implementation's dependencies with tested versions.
-# This placeholder intentionally installs no packages.
-# Confirm the Python version and PyTorch/CUDA installation separately.
-# Do not guess a framework or copy package versions from another project.
+# Research implementation dependencies have not been supplied.
+# The paper specifies MATD3, ROS 2, PX4 SITL, Gazebo Sim 8 and uXRCE-DDS,
+# but does not pin a Python backend, differentiable QP solver or package versions.
+# This documentation-only file installs no packages.
+# See docs/installation.md before attempting to run experiments.

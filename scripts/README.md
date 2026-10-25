@@ -1,10 +1,9 @@
-# Entry points
+# Experiment entry points
 
-Add the real training, evaluation, and plotting scripts after importing the implementation.
-Each script should expose help, accept explicit configuration and seed inputs, and document
-its outputs. Do not present a stub as a working experiment.
+No executable experiment entry points have been supplied.
 
-Suggested roles (names may change):
-- train.py: train one seed and save configuration, logs, and checkpoints.
-- evaluate.py: evaluate a checkpoint with the documented episode protocol.
-- plot_results.py: aggregate results and regenerate a specified paper figure.
+The implementation release needs tested commands for simulator startup, one-scene checkpoint evaluation, the frozen held-out suite, training, and result aggregation/plotting. Each command should accept explicit configuration and checkpoint paths, record seeds and provenance, and explain its outputs.
+
+The supplied legacy make_figs.py is not installed here as a reproduction tool: it depends on missing local run logs and certificate data and uses an older settling threshold. See [the artifact mapping](../docs/reproduction.md#result-to-artifact-mapping).
+
+Do not infer full experiment configurations from the documentation JSON files.
