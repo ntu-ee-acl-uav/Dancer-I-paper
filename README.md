@@ -4,20 +4,10 @@
 
 DANCER navigates a **three-UAV bearing-rigid formation through dense static obstacles**. A shared MATD3 policy commands collective translation, scale and yaw; an analytic bearing controller regulates formation shape, and per-UAV CBF–QPs filter velocity commands. The team must reach the goal **and settle**, rather than simply pass through it.
 
-<p align="center">
-  <a href="assets/media/gazebo-simulation.mp4?raw=true"><img src="assets/media/gazebo-preview.gif" width="48%" alt="Gazebo simulation preview: three UAVs with colored lidar ray visualizations in a forest scene"></a>
-  <a href="assets/media/practical-motivation.mp4?raw=true"><img src="assets/media/practical-motivation.gif" width="48%" alt="Concept animation: reaching a communication hotspot versus braking, settling and holding"></a>
-  <br>
-  <a href="assets/media/formation-safety.mp4?raw=true"><img src="assets/media/formation-safety.gif" width="48%" alt="Concept animation: local safety corrections can deform a formation; collective adaptation helps recover it"></a>
-  <a href="assets/media/settled-arrival.mp4?raw=true"><img src="assets/media/settled-arrival.gif" width="48%" alt="Concept animation: goal contact versus settled arrival"></a>
-</p>
-
-*Top left: Gazebo recording. Top right: practical motivation. Bottom left: formation safety. Bottom right: terminal settling. The three diagrams are conceptual animations.*
-
-**Video:** [Download full-length Gazebo simulation (MP4, 69.6 s)](assets/media/gazebo-simulation.mp4?raw=true) · [Media gallery and source details](docs/media.md)  
+**Demonstrations:** [Concept animations](#2-concept-animations) · [Gazebo simulation](#3-gazebo-simulation) · [Media guide](docs/media.md)  
 **Documentation:** [Method](docs/method.md) · [Evaluation](docs/reproduction.md) · [Parameters](configs/README.md)
 
-**Update — 2026-10-29:** added the author's concept animations, Gazebo screenshots and simulation recording.  
+**Update — 2026-10-29:** three concept animations and two full-length Gazebo recordings are available below, with a gallery of simulator views.  
 **Code release:** research code and trained checkpoints are not available yet. This repository currently provides demonstrations and paper documentation.
 
 ## 1. Related Paper
@@ -29,7 +19,15 @@ DANCER navigates a **three-UAV bearing-rigid formation through dense static obst
 
 The complete author list, public paper link and final citation will be added when confirmed.
 
-## 2. What the Animations Show
+## 2. Concept Animations
+
+<p align="center">
+  <img src="assets/media/practical-motivation.gif" width="32%" alt="Practical motivation: reaching a communication hotspot versus braking, settling and holding">
+  <img src="assets/media/formation-safety.gif" width="32%" alt="Formation safety: local safety corrections can deform a formation; collective adaptation helps recover it">
+  <img src="assets/media/settled-arrival.gif" width="32%" alt="Settled arrival: goal contact versus braking and staying near the goal">
+</p>
+
+*From left to right: practical motivation, formation safety and settled arrival. These are explanatory diagrams.*
 
 - **Practical motivation — arrive ready to serve.** A UAV formation serving a communication hotspot needs to slow down and recover its geometry before service begins. Crossing the target region alone does not establish a stable operating configuration.
 - **Formation safety — adapt together.** Individual obstacle-avoidance corrections can stretch or deform the team. Collective scaling and yaw let the formation adjust its footprint, while bearing feedback regulates its shape.
@@ -39,25 +37,39 @@ The simulation certificate uses a **0.3 m goal radius**, a **0.1 m/s centroid-sp
 
 ## 3. Gazebo Simulation
 
-The author-provided recording shows three quadrotors in a wooded Gazebo environment with colored lidar-ray overlays. The still images show the scene from different viewpoints and with different sensor visualizations.
+The two author-provided recordings show three quadrotors in a wooded Gazebo environment. One displays the three colored lidar overlays; the other shows selected sensor overlays as the camera moves around the formation.
+
+### Simulation recordings
 
 <p align="center">
-  <img src="assets/media/gazebo-lidar-view.jpg" width="48%" alt="Oblique Gazebo view showing a blue lidar-ray overlay and nearby UAV markers">
-  <img src="assets/media/gazebo-three-lidars.jpg" width="48%" alt="Gazebo scene with red, green and blue lidar-ray overlays">
+  <a href="assets/media/gazebo-simulation.mp4?raw=true"><img src="assets/media/gazebo-preview.gif" width="48%" alt="Three-lidar simulation preview; click to download the full 69.6-second recording"></a>
+  <a href="assets/media/gazebo-selected-lidar.mp4?raw=true"><img src="assets/media/gazebo-selected-preview.gif" width="48%" alt="Selected-lidar simulation preview; click to download the full 101.2-second recording"></a>
+</p>
+
+**Left — three lidar overlays:** [Download full video · 69.6 s](assets/media/gazebo-simulation.mp4?raw=true)  
+**Right — selected lidar overlays:** [Download full video · 101.2 s](assets/media/gazebo-selected-lidar.mp4?raw=true)
+
+The previews loop short excerpts at normal speed: seconds **50–60** on the left and **20–30** on the right. Each MP4 retains its complete recording. See the [media guide](docs/media.md) for source and conversion details.
+
+### Simulator views
+
+<p align="center">
+  <a href="assets/media/gazebo-lidar-view.jpg"><img src="assets/media/gazebo-lidar-view-thumb.jpg" width="48%" alt="Oblique Gazebo view showing a blue lidar-ray overlay and nearby UAV markers"></a>
+  <a href="assets/media/gazebo-three-lidars.jpg"><img src="assets/media/gazebo-three-lidars-thumb.jpg" width="48%" alt="Gazebo scene with red, green and blue lidar-ray overlays"></a>
 </p>
 
 *Sensor views: an individual ray overlay (left) and the three colored overlays together (right).*
 
 <p align="center">
-  <img src="assets/media/gazebo-overhead.jpg" width="48%" alt="Overhead Gazebo view of the UAV team among trees">
-  <img src="assets/media/gazebo-formation.jpg" width="300" alt="Three quadrotors visible in the wooded Gazebo scene without ray overlays">
+  <a href="assets/media/gazebo-overhead.jpg"><img src="assets/media/gazebo-overhead-thumb.jpg" width="48%" alt="Overhead Gazebo view of the UAV team among trees"></a>
+  <a href="assets/media/gazebo-formation.jpg"><img src="assets/media/gazebo-formation-thumb.jpg" width="48%" alt="Three quadrotors visible in the wooded Gazebo scene without ray overlays"></a>
 </p>
 
 *Scene views: overhead obstacle context (left) and the three vehicles without the ray overlays (right).*
 
-[**Download the complete simulation recording →**](assets/media/gazebo-simulation.mp4?raw=true)
+*Previews are cropped to a consistent 16:9 frame. Click any still image to open the complete original.*
 
-The looping preview uses seconds **50–60**, at the original playback speed with fewer frames. The full MP4 retains the entire **69.6-second** recording. These are qualitative simulator demonstrations; no experiment IDs or logs were supplied to associate them with the benchmark table. Lidar visualization does not establish that raw scans are policy inputs—the manuscript describes a policy using obstacle records.
+These are qualitative simulator demonstrations; no experiment IDs or logs were supplied to associate them with the benchmark table. Lidar visualization does not establish that raw scans are policy inputs—the manuscript describes a policy using obstacle records.
 
 ## 4. Method Overview
 
@@ -106,7 +118,7 @@ The manuscript specifies **Gazebo Sim 8, PX4 SITL in lockstep, ROS 2 and uXRCE-D
 
 | Resource | Status |
 | --- | --- |
-| Concept animations, Gazebo screenshots and video | Available in [assets/media/](assets/media/) |
+| Concept animations, Gazebo screenshots and videos | Available in [assets/media/](assets/media/) |
 | Method and experiment documentation | Available in [docs/](docs/method.md) |
 | Parameter records | Available in [configs/](configs/README.md); documentation only |
 | Research code, simulator worlds and trained models | Pending |

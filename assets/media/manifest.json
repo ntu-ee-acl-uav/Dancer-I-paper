@@ -8,14 +8,15 @@
     "photo_5985599108590276208_y.jpg": "57df617c419e0909417d26f3e30875a7f6bc2fb7dbe810f0af9bb08598840aea",
     "photo_5985599108590276209_y.jpg": "1551bcbdee1bdde752f05df99ea7441a96982bdcd2b7567b7e9eebb70fe218d8",
     "photo_5985599108590276210_x.jpg": "49a968842052a369ade70bdd585b264ebf0d5586a95c25b94d684be87cc911ec",
-    "simulation_lidars_three.mp4": "e5d26ca7e9ab37787346a0ef76bfd3799ceb588218a15761e43ff1eb6f316d66"
+    "simulation_lidars_three.mp4": "e5d26ca7e9ab37787346a0ef76bfd3799ceb588218a15761e43ff1eb6f316d66",
+    "simulation_lidar _selected.mp4": "b5d44067703f8858703778dea190358e5d26c6da9d96273940cc30338ff293d8"
   },
   "files": {
     "formation-safety.gif": {
-      "bytes": 270877,
-      "sha256": "a4d2ab7e87eba8c5767cc0326a330469575ec5654c72e76e8403a1a6a2153e1c",
+      "bytes": 270405,
+      "sha256": "da8d27059e8a9daa6c507a5075132e804dfa87b32717a8462b932a594e490ab5",
       "width": 320,
-      "height": 160,
+      "height": 180,
       "frames": 149,
       "loop": 0,
       "duration_ms": 8940
@@ -26,15 +27,21 @@
     },
     "gazebo-formation.jpg": {
       "bytes": 63923,
-      "sha256": "49a968842052a369ade70bdd585b264ebf0d5586a95c25b94d684be87cc911ec"
+      "sha256": "49a968842052a369ade70bdd585b264ebf0d5586a95c25b94d684be87cc911ec",
+      "width": 652,
+      "height": 789
     },
     "gazebo-lidar-view.jpg": {
       "bytes": 131933,
-      "sha256": "73f732ee24ee88a285af9d6216bd4ba1018625b6067187a876b3693bc7b4e5d7"
+      "sha256": "73f732ee24ee88a285af9d6216bd4ba1018625b6067187a876b3693bc7b4e5d7",
+      "width": 1280,
+      "height": 943
     },
     "gazebo-overhead.jpg": {
       "bytes": 207431,
-      "sha256": "57df617c419e0909417d26f3e30875a7f6bc2fb7dbe810f0af9bb08598840aea"
+      "sha256": "57df617c419e0909417d26f3e30875a7f6bc2fb7dbe810f0af9bb08598840aea",
+      "width": 1280,
+      "height": 943
     },
     "gazebo-preview.gif": {
       "bytes": 1087274,
@@ -51,7 +58,9 @@
     },
     "gazebo-three-lidars.jpg": {
       "bytes": 202031,
-      "sha256": "1551bcbdee1bdde752f05df99ea7441a96982bdcd2b7567b7e9eebb70fe218d8"
+      "sha256": "1551bcbdee1bdde752f05df99ea7441a96982bdcd2b7567b7e9eebb70fe218d8",
+      "width": 1280,
+      "height": 943
     },
     "practical-motivation.gif": {
       "bytes": 346435,
@@ -67,10 +76,10 @@
       "sha256": "49a5e47772e95cc6c9f6f56123ceccb6041b0f3aee3a2bf6f93ffba97570c39e"
     },
     "settled-arrival.gif": {
-      "bytes": 243933,
-      "sha256": "359e3bc4e6912493f4f31af0c638aac7b9994bb472732da1473b37196662fc09",
+      "bytes": 244488,
+      "sha256": "2327bbba0dc6672123c97820281e7047a2b40951a1953597cb25e5f00586ae94",
       "width": 320,
-      "height": 160,
+      "height": 180,
       "frames": 149,
       "loop": 0,
       "duration_ms": 8940
@@ -78,13 +87,85 @@
     "settled-arrival.mp4": {
       "bytes": 19726,
       "sha256": "a3b342bc55cbf4d8ecee477c4c5cb5de1027b40a68ae039af1930ded202153fb"
+    },
+    "gazebo-formation-thumb.jpg": {
+      "bytes": 18506,
+      "sha256": "508c0aecabc734432098f42d53648ed0fb49e4f8a06ba22a8028e0b7be51fb62",
+      "width": 640,
+      "height": 360
+    },
+    "gazebo-lidar-view-thumb.jpg": {
+      "bytes": 34748,
+      "sha256": "16df426a60cbb122b8007d1a46bf71ef7ad3b9478d81a796be33578795247c15",
+      "width": 640,
+      "height": 360
+    },
+    "gazebo-overhead-thumb.jpg": {
+      "bytes": 68874,
+      "sha256": "deb1e1bfc0720c65f68a4ca9f260c760c98df286e183243c0d34f8feaa80fed5",
+      "width": 640,
+      "height": 360
+    },
+    "gazebo-selected-lidar.mp4": {
+      "bytes": 2861593,
+      "sha256": "e0b5c783155493564f40ee91a133307b0a7e5432fee8a7b67afafbce4e70bbe5"
+    },
+    "gazebo-selected-preview.gif": {
+      "bytes": 243074,
+      "sha256": "cbf7656100653806bf0c56c0d227cf7c0af6374a72131265e4c13ddb3e6ed579",
+      "width": 480,
+      "height": 270,
+      "frames": 50,
+      "loop": 0,
+      "duration_ms": 10000
+    },
+    "gazebo-three-lidars-thumb.jpg": {
+      "bytes": 58229,
+      "sha256": "7e322a857f358c668bf0741b537ba927448bfd2703921aa39c940a430371ecf4",
+      "width": 640,
+      "height": 360
     }
   },
   "conversion": {
     "tool": "FFmpeg 7.1 (imageio-ffmpeg 0.7.0)",
-    "concept_gifs": "Native dimensions; native frame timing; 128-color palette; Bayer dithering; infinite loop",
+    "concept_gifs": "320x180; safety and arrival padded with 10 white pixels above and below; native frame timing; 128 colors; infinite loop",
     "full_video": "Complete 69.6 s; 960x540 at source 10 fps; H.264 CRF 30; yuv420p; faststart; source has no audio",
     "simulator_preview": "Source 50-60 s; normal speed; 480x270; 5 fps; 96 colors; infinite loop",
-    "screenshots": "Original bytes retained"
+    "screenshots": "Original bytes retained",
+    "selected_lidar_video": "Complete 101.2 s; 960x540 at source 10 fps; H.264 CRF 30; yuv420p; faststart; no source audio",
+    "selected_lidar_preview": "Source 20-30 s; normal speed; 480x270; 5 fps; 96 colors; infinite loop",
+    "screenshot_thumbnails": {
+      "size": [
+        640,
+        360
+      ],
+      "crop_xywh": {
+        "gazebo-lidar-view": [
+          0,
+          150,
+          1280,
+          720
+        ],
+        "gazebo-three-lidars": [
+          0,
+          223,
+          1280,
+          720
+        ],
+        "gazebo-overhead": [
+          0,
+          111,
+          1280,
+          720
+        ],
+        "gazebo-formation": [
+          0,
+          365,
+          652,
+          366
+        ]
+      },
+      "originals": "Original JPG bytes retained; thumbnail links open the complete images"
+    }
   }
 }
