@@ -12,7 +12,7 @@ The documentation was prepared from the supplied anonymous manuscript, titled **
 - Complete author list, order, affiliations and corresponding-author address: unconfirmed
 - Raw logs, model checkpoints and supplement: not supplied
 
-The source PDF is a working draft with colored edits. It is not bundled as a final public paper. The repository name retains the existing ICRA-paper URL, while the content now describes the RA-L manuscript.
+The source PDF is a working draft with colored edits. It is not bundled as a final public paper. The repository was renamed to Dancer-I-paper on 2026-10-29. Its content describes the RA-L manuscript.
 
 ## Table II transcription
 
@@ -45,8 +45,12 @@ Sample sizes stated in Table II: all cells 319; D/XD cells 164. The draft report
 | Legacy make_figs.py | Uses 0.5 m/s settling threshold, T/T+S comparisons, a missing certificate JSON and local run paths | Obtain the current plotting pipeline; do not apply it to the 0.1 m/s five-method protocol |
 | V experiments opening | Claims code/logs/video are available at an anonymized placeholder URL | Replace with the actual release URL once artifacts exist |
 
-The original result figures remain outside the repository's presentation assets. Only conceptual figures 1–3 are used on the homepage. No placeholder values were silently turned into a new result chart.
+The original result figures remain outside the repository's presentation assets. Conceptual manuscript figures 1–3 are retained; the homepage also includes the separately supplied demonstration media. No placeholder values were silently turned into a new result chart.
 
 ## Presentation references
 
-The repository structure was informed by [HKU-MARS FAST-LIVO2](https://github.com/hku-mars/FAST-LIVO2) (method illustration, related paper, environment and examples) and [UZH-RPG CL-Buffer](https://github.com/uzh-rpg/cl_initial_buffer) (clear paper identity, scope of released code and usage). Their implementations and experimental claims were not copied into DANCER.
+The repository structure was informed by [HKU-MARS FAST-LIVO2](https://github.com/hku-mars/FAST-LIVO2) (method illustration, related paper, environment and examples) and [UZH-RPG CL-Buffer](https://github.com/uzh-rpg/cl_initial_buffer) (clear paper identity, scope of released code and usage). The 2026-10-29 media update follows the visual-gallery and numbered-section presentation of [ZJU-FAST-Lab EGO-Planner](https://github.com/ZJU-FAST-Lab/ego-planner). Their implementations and experimental claims were not copied into DANCER.
+
+## Demonstration update — 2026-10-29
+
+Three concept animations, four Gazebo screenshots and a simulator video have since been supplied. See [media provenance](media.md). These qualitative materials do not resolve the raw-log, placeholder-result or hardware-status checks above.

@@ -1,6 +1,6 @@
 # Installation and availability
 
-The repository currently contains documentation and figures. It has no training/evaluation entry point, ROS 2 packages, simulator worlds, or model weights. Installing the placeholder requirements file will not produce a runnable DANCER environment.
+The repository currently contains documentation, figures and demonstration media. It has no training/evaluation entry point, ROS 2 packages, simulator worlds, or model weights. Installing the placeholder requirements file will not produce a runnable DANCER environment.
 
 ## Stack stated in the manuscript
 
@@ -17,8 +17,8 @@ The repository currently contains documentation and figures. It has no training/
 ## Available now
 
 ```bash
-git clone https://github.com/ntu-ee-acl-uav/ICRA-paper.git
-cd ICRA-paper
+git clone https://github.com/ntu-ee-acl-uav/Dancer-I-paper.git
+cd Dancer-I-paper
 ```
 
 Read the [method](method.md), [parameter records](../configs/README.md), and [evaluation protocol](reproduction.md).

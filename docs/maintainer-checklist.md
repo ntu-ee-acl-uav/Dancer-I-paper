@@ -38,5 +38,7 @@ This checklist records what remains after the paper-based documentation update.
 - [x] Add source-based method, protocol, figures and availability documentation.
 - [ ] Add tested demo, training and evaluation commands.
 - [ ] Select the software license and retain required third-party notices.
-- [ ] Confirm figure/public-manuscript release rights and video hosting URL.
-- [ ] Confirm the intended repository visibility and final repository name.
+- [x] Add supplied concept animations, Gazebo screenshots and the full-length simulator video.
+- [ ] Confirm final public-manuscript release rights and any external video hosting URL.
+- [x] Rename the repository to Dancer-I-paper as requested.
+- [ ] Confirm the intended repository visibility before public release.

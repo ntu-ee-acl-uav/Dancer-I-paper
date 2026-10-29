@@ -12,4 +12,4 @@ The two JPEGs were rendered directly from the supplied PDFs using Poppler, with 
 
 The architecture diagram omits the separate ordered-input scale branch described in Section IV-C; its pooling invariance must not be generalized to the complete actor. The README and method document make this distinction explicit.
 
-Result plots are excluded from presentation assets pending the checks in [result provenance](../docs/results.md). No video has been supplied.
+Result plots are excluded from presentation assets pending the checks in [result provenance](../docs/results.md). The [media directory](media/) now contains author-supplied animations, simulator screenshots and a compressed full-length recording. See [the media guide](../docs/media.md) for source mapping and conversion details.
