@@ -5,16 +5,16 @@
 DANCER navigates a **three-UAV bearing-rigid formation through dense static obstacles**. A shared MATD3 policy commands collective translation, scale and yaw; an analytic bearing controller regulates formation shape, and per-UAV CBF–QPs filter velocity commands. The team must reach the goal **and settle**, rather than simply pass through it.
 
 <p align="center">
-  <a href="assets/media/gazebo-simulation.mp4"><img src="assets/media/gazebo-preview.gif" width="48%" alt="Gazebo simulation preview: three UAVs with colored lidar ray visualizations in a forest scene"></a>
-  <a href="assets/media/practical-motivation.mp4"><img src="assets/media/practical-motivation.gif" width="48%" alt="Concept animation: reaching a communication hotspot versus braking, settling and holding"></a>
+  <a href="assets/media/gazebo-simulation.mp4?raw=true"><img src="assets/media/gazebo-preview.gif" width="48%" alt="Gazebo simulation preview: three UAVs with colored lidar ray visualizations in a forest scene"></a>
+  <a href="assets/media/practical-motivation.mp4?raw=true"><img src="assets/media/practical-motivation.gif" width="48%" alt="Concept animation: reaching a communication hotspot versus braking, settling and holding"></a>
   <br>
-  <a href="assets/media/formation-safety.mp4"><img src="assets/media/formation-safety.gif" width="48%" alt="Concept animation: local safety corrections can deform a formation; collective adaptation helps recover it"></a>
-  <a href="assets/media/settled-arrival.mp4"><img src="assets/media/settled-arrival.gif" width="48%" alt="Concept animation: goal contact versus settled arrival"></a>
+  <a href="assets/media/formation-safety.mp4?raw=true"><img src="assets/media/formation-safety.gif" width="48%" alt="Concept animation: local safety corrections can deform a formation; collective adaptation helps recover it"></a>
+  <a href="assets/media/settled-arrival.mp4?raw=true"><img src="assets/media/settled-arrival.gif" width="48%" alt="Concept animation: goal contact versus settled arrival"></a>
 </p>
 
 *Top left: Gazebo recording. Top right: practical motivation. Bottom left: formation safety. Bottom right: terminal settling. The three diagrams are conceptual animations.*
 
-**Video:** [Full-length Gazebo simulation (MP4, 69.6 s)](assets/media/gazebo-simulation.mp4) · [Media gallery and source details](docs/media.md)  
+**Video:** [Download full-length Gazebo simulation (MP4, 69.6 s)](assets/media/gazebo-simulation.mp4?raw=true) · [Media gallery and source details](docs/media.md)  
 **Documentation:** [Method](docs/method.md) · [Evaluation](docs/reproduction.md) · [Parameters](configs/README.md)
 
 **Update — 2026-10-29:** added the author's concept animations, Gazebo screenshots and simulation recording.  
@@ -55,7 +55,7 @@ The author-provided recording shows three quadrotors in a wooded Gazebo environm
 
 *Scene views: overhead obstacle context (left) and the three vehicles without the ray overlays (right).*
 
-[**Watch or download the complete simulation recording →**](assets/media/gazebo-simulation.mp4)
+[**Download the complete simulation recording →**](assets/media/gazebo-simulation.mp4?raw=true)
 
 The looping preview uses seconds **50–60**, at the original playback speed with fewer frames. The full MP4 retains the entire **69.6-second** recording. These are qualitative simulator demonstrations; no experiment IDs or logs were supplied to associate them with the benchmark table. Lidar visualization does not establish that raw scans are policy inputs—the manuscript describes a policy using obstacle records.
 

@@ -6,9 +6,9 @@ The author supplied three concept animations, four Gazebo screenshots and one si
 
 | Animation | Preview | Original supplied MP4 |
 | --- | --- | --- |
-| Practical motivation | [Looping GIF](../assets/media/practical-motivation.gif) | [MP4](../assets/media/practical-motivation.mp4) |
-| Formation safety | [Looping GIF](../assets/media/formation-safety.gif) | [MP4](../assets/media/formation-safety.mp4) |
-| Settled arrival | [Looping GIF](../assets/media/settled-arrival.gif) | [MP4](../assets/media/settled-arrival.mp4) |
+| Practical motivation | [Looping GIF](../assets/media/practical-motivation.gif) | [MP4](../assets/media/practical-motivation.mp4?raw=true) |
+| Formation safety | [Looping GIF](../assets/media/formation-safety.gif) | [MP4](../assets/media/formation-safety.mp4?raw=true) |
+| Settled arrival | [Looping GIF](../assets/media/settled-arrival.gif) | [MP4](../assets/media/settled-arrival.mp4?raw=true) |
 
 **Practical motivation:** the animation contrasts passing through a communication hotspot with braking, settling and holding a useful formation.
 
@@ -16,13 +16,13 @@ The author supplied three concept animations, four Gazebo screenshots and one si
 
 **Settled arrival:** entering the goal region briefly is different from remaining near it at low speed. The manuscript's exact dwell certificate and separate size-recovery metric are documented in [method.md](method.md).
 
-These are explanatory schematics, not measured trajectories or controlled baseline comparisons. Their source filenames end in ".gif.mp4", but the files are H.264 MP4 videos. The original MP4 bytes are retained. The GIFs preserve native resolution and playback timing, with a reduced color palette and continuous looping. The source resolution is 320 × 180 for motivation and 320 × 160 for the other two; conversion does not restore missing text detail.
+These are explanatory schematics, not measured trajectories or controlled baseline comparisons. Their source filenames end in ".gif.mp4?raw=true", but the files are H.264 MP4 videos. The original MP4 bytes are retained. The GIFs preserve native resolution and playback timing, with a reduced color palette and continuous looping. The source resolution is 320 × 180 for motivation and 320 × 160 for the other two; conversion does not restore missing text detail.
 
 ## Gazebo recording
 
-[**Full-length simulation MP4 (69.6 seconds)**](../assets/media/gazebo-simulation.mp4)
+[**Full-length simulation MP4 (69.6 seconds)**](../assets/media/gazebo-simulation.mp4?raw=true)
 
-[![Gazebo simulation excerpt with colored lidar-ray overlays.](../assets/media/gazebo-preview.gif)](../assets/media/gazebo-simulation.mp4)
+[![Gazebo simulation excerpt with colored lidar-ray overlays.](../assets/media/gazebo-preview.gif)](../assets/media/gazebo-simulation.mp4?raw=true)
 
 The video shows three quadrotors in a wooded Gazebo scene with red, green and blue lidar-ray visualizations. The camera moves around the scene. The full recording includes views partly occluded by tree foliage.
 
@@ -30,6 +30,8 @@ The video shows three quadrotors in a wooded Gazebo scene with red, green and bl
 - Inline preview: source seconds 50–60, 480 × 270, 5 fps, normal playback speed, looping.
 - Original recording: 1920 × 1080, 10 fps, approximately 142 MB. It remains in the supplied local materials; the repository hosts the compressed full-length derivative.
 - The source has no audio stream.
+
+MP4 links use GitHub's raw download endpoint because GitHub's repository file viewer does not preview these videos. The GIFs play inline; download an MP4 to watch the complete recording in a video player.
 
 The preview is an excerpt, not a separate experiment. No controller checkpoint, scene ID, goal trace or certificate log was supplied with this media. The footage illustrates the simulator setup and sensor overlays; it does not independently demonstrate the numerical success rate, a dwell certificate, or real-world flight performance. The manuscript's obstacle-record policy input should not be confused with the visible raw lidar rays.
 
