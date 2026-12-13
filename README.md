@@ -3,7 +3,28 @@
 **DANCER: Learning Dense-Clutter Navigation and Settled Arrival for
 Bearing-Rigid UAV Formations via Safe Reinforcement Learning**
 
-DANCER navigates a **three-UAV bearing-rigid formation through dense static obstacles**. A shared MATD3 policy commands collective translation, scale and yaw; an analytic bearing controller regulates formation shape, and per-UAV CBF–QPs filter velocity commands. The team must reach the goal **and settle**, rather than simply pass through it.
+**Abstract**— Bringing a UAV formation through dense clutter
+and settling it at a goal remains a bottleneck for learned for-
+mation navigation: safety filters distort the formation each time
+they intervene, and policies judged by goal contact are never
+required to stop. To solve this, we introduce DANCER, a safe
+reinforcement-learning framework for bearing-rigid formations
+that explicitly separates shape regulation, collective motion, and
+safety. Rather than letting each UAV learn its own velocity,
+an analytic bearing controller regulates the shape, one shared
+policy commands only the collective translation, scale, and yaw,
+and per-UAV control barrier function quadratic programs filter
+the executed velocities. Trained on the filtered actions with a
+clearance-aware reward, the policy keeps safety interventions
+rare and uses scaling to pass narrow gaps and recover its size.
+Identifying key training design choices, with a reward built
+around it, teaches the transition from fast traversal to braking
+and settling at the goal. In PX4 software-in-the-loop simulation
+on 319 paired held-out scenes, DANCER reaches 97% certified
+success, against 74% and 64% for two learning-based baselines,
+with the filter active in only 12% of the steps. Deployed on
+three quadrotors without retraining, it passes dense obstacles
+and settles at the goal in all five flights. 
 
 **Demonstrations:** [Concept animations](#2-concept-animations) · [Gazebo simulation](#3-gazebo-simulation) · [Media guide](docs/media.md)  
 **Documentation:** [Method](docs/method.md) · [Evaluation](docs/reproduction.md) · [Parameters](configs/README.md)
