@@ -1,6 +1,7 @@
 # DANCER
 
-**Dwell-Validated Arrival and Null-Space Collision Avoidance in Dense Environments via Reinforcement Learning for Bearing-Rigid UAV Formations**
+**DANCER: Learning Dense-Clutter Navigation and Settled Arrival for
+Bearing-Rigid UAV Formations via Safe Reinforcement Learning**
 
 DANCER navigates a **three-UAV bearing-rigid formation through dense static obstacles**. A shared MATD3 policy commands collective translation, scale and yaw; an analytic bearing controller regulates formation shape, and per-UAV CBF–QPs filter velocity commands. The team must reach the goal **and settle**, rather than simply pass through it.
 
