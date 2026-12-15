@@ -36,10 +36,6 @@ and settles at the goal in all five flights.
 
 **DANCER: Dwell-Validated Arrival and Null-Space Collision Avoidance in Dense Environments via Reinforcement Learning for Bearing-Rigid UAV Formations**
 
-**Project researcher:** Morteza Aliyari, doctoral student at National Taiwan University.  
-**Status:** manuscript in preparation for submission to IEEE Robotics and Automation Letters (RA-L).
-
-The complete author list, public paper link and final citation will be added when confirmed.
 
 ## 2. Concept Animations
 
